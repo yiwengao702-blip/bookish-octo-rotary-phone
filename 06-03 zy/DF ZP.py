@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+
 # 智谱
 from zhipuai import ZhipuAI
 zhipu_client = ZhipuAI(api_key=os.getenv("ZHIPU_API_KEY"))

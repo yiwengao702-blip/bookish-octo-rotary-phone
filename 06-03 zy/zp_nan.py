@@ -12,3 +12,4 @@ print(res.choices[0].message.content)
 
 
 
+

@@ -22,5 +22,6 @@ llm_silicon = init_chat_model(
 )
 
 
+
 print("百炼：", llm_bl.invoke("你好!你是哪家大模型").content)
 print("硅基：", llm_silicon.invoke("你好!你是哪家大模型").content)
