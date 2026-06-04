@@ -10,3 +10,5 @@ res = client.chat.completions.create(
 )
 print(res.choices[0].message.content)
 
+
+
