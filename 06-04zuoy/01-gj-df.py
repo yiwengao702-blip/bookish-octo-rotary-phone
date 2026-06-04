@@ -13,6 +13,7 @@ llm = ChatOpenAI(
     model="deepseek-ai/DeepSeek-V4-Flash"
 )
 
+
 conversation = [
     SystemMessage(content="你是一个有帮助的AI助手"),
     HumanMessage(content="你好，我叫gyw"),
