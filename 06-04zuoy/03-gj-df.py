@@ -14,6 +14,7 @@ llm = ChatOpenAI(
 
 
 
+
 # async def call_llm_async():
 #     response = await llm.ainvoke("什么是LangChain？")
 #     print(response.content)

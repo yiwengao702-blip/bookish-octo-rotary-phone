@@ -7,6 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
 llm = ChatOpenAI(
     base_url=os.getenv("DF_BASE_URL"),
     api_key=os.getenv("DF_API_KEY"),
