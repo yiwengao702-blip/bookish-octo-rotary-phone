@@ -22,7 +22,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-
 llm = init_chat_model(
     model="deepseek-ai/DeepSeek-V4-Flash",
     model_provider="openai",
@@ -46,7 +45,6 @@ summary_chain = (
     )
     | llm | StrOutputParser()
 )
-
 # 并行，汇总
 full_chain = {
     "paragraph_1": paragraph_1_chain,

@@ -15,7 +15,6 @@
 # user2 = User(name="李四", age=30, email="lisi@example.com")
 # print(user2.age)
 
-
 from langchain_core.output_parsers import PydanticOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field, field_validator

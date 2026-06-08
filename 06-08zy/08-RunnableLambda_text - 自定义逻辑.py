@@ -12,3 +12,4 @@ protocol_adder = RunnableLambda(add_protocol)
 url_processor = domain_extractor | protocol_adder
 result = url_processor.invoke("https://www.123.com/path")
 print(result)
+

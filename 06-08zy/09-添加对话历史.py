@@ -29,7 +29,6 @@ llm = ChatOpenAI(
     temperature=0.0
 )
 
-
 chain = prompt | llm
 
 chain_with_history = RunnableWithMessageHistory(

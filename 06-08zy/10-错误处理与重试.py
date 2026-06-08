@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-
 prompt = ChatPromptTemplate.from_template("请用一句话夸奖一下：{target}")
 parser = StrOutputParser()
 

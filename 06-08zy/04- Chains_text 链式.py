@@ -2,7 +2,6 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain.chat_models import init_chat_model
 import os
 from dotenv import load_dotenv
-
 load_dotenv()
 
 prompt = ChatPromptTemplate.from_template("请用{tone}风格回答：{question}")

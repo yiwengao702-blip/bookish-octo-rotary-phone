@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-
 llm = ChatOpenAI(
     model="deepseek-ai/DeepSeek-V4-Flash",
     temperature=0.0,

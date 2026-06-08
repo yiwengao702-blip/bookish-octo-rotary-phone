@@ -24,7 +24,6 @@ fallback_llm = ChatOpenAI(
     api_key=os.getenv("King_API_KEY")
 )
 
-
 primary_llm_with_retry = primary_llm.with_retry(
     stop_after_attempt=3,
     retry_if_exception_type=(openai.APIError, openai.APIConnectionError)
