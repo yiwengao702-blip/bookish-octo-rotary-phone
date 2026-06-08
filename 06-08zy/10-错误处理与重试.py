@@ -24,9 +24,7 @@ llm_with_retry = llm.with_retry(
     stop_after_attempt=3
 )
 
-
 retry_chain = prompt | llm_with_retry | parser
-
 
 if __name__ == "__main__":
     try:

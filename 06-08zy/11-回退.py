@@ -4,7 +4,6 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from dotenv import load_dotenv
 import openai
-
 load_dotenv()
 
 prompt = ChatPromptTemplate.from_template("请用一句话夸奖一下：{target}")

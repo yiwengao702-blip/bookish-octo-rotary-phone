@@ -57,6 +57,7 @@ prompt = ChatPromptTemplate.from_messages([
 chain = prompt | llm | parser
 result = chain.invoke({})
 
+
 print(f"电影: {result.title}, 评分: {result.rating}/10")
 print(f"剧情简介: {result.summary}")
 print(f"是否推荐: {result.recommended}")

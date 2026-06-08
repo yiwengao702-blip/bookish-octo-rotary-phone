@@ -14,6 +14,7 @@ llm = ChatOpenAI(
     api_key=os.getenv("DF_API_KEY"),
 )
 
+
 class CalendarEvent(BaseModel):
     name: str
     date: str
