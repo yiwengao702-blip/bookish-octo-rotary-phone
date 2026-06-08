@@ -13,4 +13,5 @@ messages = chat_prompt.invoke({
     "topic": "Python装饰器",
     "question": "什么是装饰器？"
 })
+
 print(messages)

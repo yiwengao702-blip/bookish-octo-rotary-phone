@@ -21,3 +21,4 @@ few_shot_prompt = FewShotPromptTemplate(
 )
 
 print(few_shot_prompt.invoke({'input':'兴奋'}))
+

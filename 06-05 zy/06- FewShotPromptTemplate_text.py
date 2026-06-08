@@ -33,3 +33,4 @@ llm = ChatOpenAI(
 res = llm.invoke(prompt_value)
 print(res.content)
 
+
